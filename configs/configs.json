@@ -1,0 +1,43 @@
+{
+    "auth": {
+        "login": "admin",
+        "password": "system"
+    },
+    "urls": {
+        "login": "http://{ip}/admin/login.asp",
+        "network": "http://{ip}/tcpiplan.asp",
+        "wifi_basic": "http://{ip}/wlbasic.asp",
+        "wifi_encrypt": "http://{ip}/boaform/admin/formWlEncrypt",
+        "save_config": "http://{ip}/boaform/admin/formSaveConfig",
+        "reboot": "http://{ip}/reboot.asp"
+    },
+    "network": {
+        "subnet_mask": "255.255.255.192",
+        "vlan": {
+            "network": 3,
+            "ssid": 4
+        },
+        "dns_servers": ["8.8.8.8", "8.8.4.4"],
+        "config_save_delay": 5
+    },
+    "wifi": {
+        "ssid": "ESPD",
+        "password": "ROSTELECOM",
+        "security": "wpa2",
+        "channel": "auto",
+        "bandwidth": "20/40MHz"
+    },
+    "excel_settings": {
+        "file_name": "ip_r002-s1764.xlsx",
+        "sheet_name": "Sheet"
+    },
+    "timeouts": {
+        "request": 15,
+        "retries": 3,
+        "between_attempts": 2
+    },
+    "logging": {
+        "file": "netconfig.log",
+        "level": "INFO"
+    }
+}
